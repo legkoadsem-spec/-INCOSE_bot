@@ -1,0 +1,4 @@
+aiogram==2.23.1
+requests
+python-docx
+python-dotenv
